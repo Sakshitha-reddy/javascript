@@ -15,14 +15,14 @@ const product={
 console.log(product);
 
 //practise 2
-// const profile={
-//     title:"Shradha khapra",
-//     posts:195,
-//     following:4,
-//     followers:569,
-//     isFollow:true,
-//     details:"Apna College",
-// };
-// console.log(profile);
-// console.log(typeof profile);
-// console.log(typeof profile["title"]);
+const profile={
+    title:"Shradha khapra",
+    posts:195,
+    following:4,
+    followers:569,
+    isFollow:true,
+    details:"Apna College",
+};
+console.log(profile);
+console.log(typeof profile);
+console.log(typeof profile["title"]);
