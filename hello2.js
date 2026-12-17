@@ -26,3 +26,15 @@ let str="sakshitha";
 for(let i of str){
     console.log(i);
 }
+
+//loops for in
+let student={
+    name:"sakshi",
+    age:20,
+    cgpa:9.5,
+    isPass:true,
+}
+
+for(let i in student){
+    console.log(i,student[i]);
+}
