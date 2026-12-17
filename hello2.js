@@ -66,3 +66,8 @@ console.log("the cost of",obj.item,"is",obj.cost,"rupees");
 
 //temptate literal
 console.log(`the cost of ${obj.item} is ${obj.cost} rupees`);
+
+//last practise
+let fullName=prompt("enter your name");
+
+console.log("@"+fullName+fullName.length);
