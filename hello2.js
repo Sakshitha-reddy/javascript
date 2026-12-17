@@ -22,25 +22,35 @@
 // }
 
 //loops for of
-let str="sakshitha";
-for(let i of str){
-    console.log(i);
-}
+// let str="sakshitha";
+// for(let i of str){
+//     console.log(i);
+// }
 
-//loops for in
-let student={
-    name:"sakshi",
-    age:20,
-    cgpa:9.5,
-    isPass:true,
-}
+// //loops for in
+// let student={
+//     name:"sakshi",
+//     age:20,
+//     cgpa:9.5,
+//     isPass:true,
+// }
 
-for(let i in student){
-    console.log(i,student[i]);
-}
+// for(let i in student){
+//     console.log(i,student[i]);
+// }
 
-for(let i=0;i<=100;i++){
-    if(i%2===0){
-        console.log(i);
-    }
+// for(let i=0;i<=100;i++){
+//     if(i%2===0){
+//         console.log(i);
+//     }
+// }
+
+
+//number game
+let guessNum=78;
+let num=prompt("enter a number 1 t0 100:");
+
+while(num!=guessNum){
+    num=prompt("you entered wrong number ,enter again:");
 }
+console.log("you entered correct number");
