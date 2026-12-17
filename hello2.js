@@ -47,10 +47,22 @@
 
 
 //number game
-let guessNum=78;
-let num=prompt("enter a number 1 t0 100:");
+// let guessNum=78;
+// let num=prompt("enter a number 1 t0 100:");
 
-while(num!=guessNum){
-    num=prompt("you entered wrong number ,enter again:");
+// while(num!=guessNum){
+//     num=prompt("you entered wrong number ,enter again:");
+// }
+// console.log("you entered correct number");
+
+//template literals
+
+let obj={
+    item:"pen",
+    cost:10,
 }
-console.log("you entered correct number");
+
+console.log("the cost of",obj.item,"is",obj.cost,"rupees");
+
+//temptate literal
+console.log(`the cost of ${obj.item} is ${obj.cost} rupees`);
