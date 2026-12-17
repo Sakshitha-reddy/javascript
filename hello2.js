@@ -6,17 +6,23 @@
 //     console.log(number,"not a multiple of 5");
 // }
 
-let score =prompt("enter your score:");
-if(score>=80 && score<=100){
-    console.log("grade is A");//grade="A";
-}else if(score>=70 && score<=79){
-    console.log("grade is B");//grade="B";
-}else if(score>=60 && score<=69){
-    console.log("grade is C");//grade="C";
-}else if(score>=50 && score<=59){
-    console.log("grade is D");//grade="D";
-}else if(score>=0 && score<=49){
-    console.log("grade is F");//grade="F";
-}else{
-    console.log("Invalid grade");//console.log(grade);
+// let score =prompt("enter your score:");
+// if(score>=80 && score<=100){
+//     console.log("grade is A");//grade="A";
+// }else if(score>=70 && score<=79){
+//     console.log("grade is B");//grade="B";
+// }else if(score>=60 && score<=69){
+//     console.log("grade is C");//grade="C";
+// }else if(score>=50 && score<=59){
+//     console.log("grade is D");//grade="D";
+// }else if(score>=0 && score<=49){
+//     console.log("grade is F");//grade="F";
+// }else{
+//     console.log("Invalid grade");//console.log(grade);
+// }
+
+//loops for of
+let str="sakshitha";
+for(let i of str){
+    console.log(i);
 }
