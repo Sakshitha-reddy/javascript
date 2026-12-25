@@ -17,3 +17,10 @@ function sum(a,b){
 }
 
 sum(77,6);
+
+
+//arrow functions
+
+const arrSum=(a,b)=>{
+    console.log(a+b);
+}
