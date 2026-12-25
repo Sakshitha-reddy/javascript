@@ -24,3 +24,10 @@ sum(77,6);
 const arrSum=(a,b)=>{
     console.log(a+b);
 }
+
+
+//for each loop
+let arr=["delhi","mumbai","hyd"];
+arr.forEach((val)=>{
+    console.log(val);
+});
